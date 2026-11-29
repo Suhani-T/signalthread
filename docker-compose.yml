@@ -1,0 +1,22 @@
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: signalthread-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: signalthread
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: signalthread
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U signalthread -d signalthread"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
