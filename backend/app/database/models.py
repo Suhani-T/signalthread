@@ -2,7 +2,8 @@
 from datetime import datetime, timezone
 
 from sqlmodel import SQLModel, Field
-from sqlalchemy import Column, JSON, UniqueConstraint
+from sqlalchemy import Column, JSON, UniqueConstraint, CheckConstraint
+
 from pgvector.sqlalchemy import Vector
 
 
@@ -45,6 +46,13 @@ class Story(SQLModel, table=True):
 
 class ArticleStory(SQLModel, table=True):
     __tablename__ = "article_stories"
+
+    __table_args__ = (
+        CheckConstraint(
+            "relationship_type IN ('duplicate', 'related', 'new_development')",
+            name="ck_article_story_relationship_type"
+        ),
+    )
 
     article_id: int = Field(
         foreign_key="articles.id",

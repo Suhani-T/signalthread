@@ -4,3 +4,4 @@ sqlmodel
 psycopg[binary]
 pgvector
 pydantic-settings
+uvicorn[standard]
