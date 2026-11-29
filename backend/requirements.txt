@@ -5,3 +5,6 @@ psycopg[binary]
 pgvector
 pydantic-settings
 uvicorn[standard]
+feedparser
+requests
+
