@@ -219,3 +219,4 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+test_rss_extraction.py
