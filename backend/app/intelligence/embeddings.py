@@ -186,3 +186,31 @@ def embed_articles(session: Session):
     print(f"Articles processed: {processed}")
     print(f"Articles skipped: {skipped}")
     print(f"Chunks created: {total_chunks}")
+
+
+def generate_query_embedding(query: str) -> list[float]:
+    """
+    Generate a normalized embedding for a user's search query.
+    """
+
+    if not query.strip():
+        raise ValueError("Search query cannot be empty.")
+
+    embedding_model = load_model()
+
+    prefixed_query = f"search_query: {query.strip()}"
+
+    embedding = embedding_model.encode(
+        [prefixed_query],
+        normalize_embeddings=True,
+        show_progress_bar=False
+    )[0]
+
+    result = embedding.tolist()
+
+    if len(result) != 768:
+        raise ValueError(
+            f"Expected 768 dimensions, got {len(result)}"
+        )
+
+    return result
