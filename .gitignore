@@ -221,3 +221,5 @@ __marimo__/
 
 test_rss_extraction.py
 test_retrieval.py
+test_gemini_connection.py
+test_enrichment.py
