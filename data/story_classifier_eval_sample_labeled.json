@@ -1,0 +1,1173 @@
+{
+  "sample_version": "2026-12-04-v1",
+  "random_seed": 42,
+  "top_k": 10,
+  "total_pairs": 50,
+  "known_anchor_pairs": 9,
+  "held_out_candidates": 41,
+  "label_instructions": {
+    "allowed_labels": [
+      "duplicate",
+      "related",
+      "new_development",
+      "unrelated",
+      "insufficient_evidence"
+    ],
+    "instruction": "Manually label each pair before running Gemini. Do not use Gemini predictions as expected labels."
+  },
+  "pairs": [
+    {
+      "pair_id": "35_49",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "high",
+      "similarity": 0.95617,
+      "title_similarity": 0.05556,
+      "time_difference_days": 18.97761574074074,
+      "article_a": {
+        "id": 35,
+        "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-10-22T22:24:34+00:00"
+      },
+      "article_b": {
+        "id": 49,
+        "title": "The Agent Said It Was Done. The Database Disagreed.",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-10-03T22:56:48+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "69_77",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "high",
+      "similarity": 0.95064,
+      "title_similarity": 0.58333,
+      "time_difference_days": 8.0,
+      "article_a": {
+        "id": 69,
+        "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-08-26T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 77,
+        "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-08-18T00:00:00+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "192_196",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "high",
+      "similarity": 0.95182,
+      "title_similarity": 0.27778,
+      "time_difference_days": 7.001087962962963,
+      "article_a": {
+        "id": 192,
+        "title": "The Future of the Global Open-Source AI Ecosystem: From DeepSeek to AI+",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-02-03T15:03:19+00:00"
+      },
+      "article_b": {
+        "id": 196,
+        "title": "Architectural Choices in China's Open-Source AI Ecosystem: Building Beyond DeepSeek",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-01-27T15:01:45+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "192_200",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "high",
+      "similarity": 0.95705,
+      "title_similarity": 0.13333,
+      "time_difference_days": 14.000798611111112,
+      "article_a": {
+        "id": 192,
+        "title": "The Future of the Global Open-Source AI Ecosystem: From DeepSeek to AI+",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-02-03T15:03:19+00:00"
+      },
+      "article_b": {
+        "id": 200,
+        "title": "One Year Since the “DeepSeek Moment”",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-01-20T15:02:10+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "196_200",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "high",
+      "similarity": 0.95361,
+      "title_similarity": 0.05882,
+      "time_difference_days": 6.999710648148148,
+      "article_a": {
+        "id": 196,
+        "title": "Architectural Choices in China's Open-Source AI Ecosystem: Building Beyond DeepSeek",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-01-27T15:01:45+00:00"
+      },
+      "article_b": {
+        "id": 200,
+        "title": "One Year Since the “DeepSeek Moment”",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-01-20T15:02:10+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "230_231",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "very_high",
+      "similarity": 0.98464,
+      "title_similarity": 0.71429,
+      "time_difference_days": 0.1370949074074074,
+      "article_a": {
+        "id": 230,
+        "title": "Building a Healthcare Robot from Simulation to Deployment with NVIDIA Isaac",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-10-29T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 231,
+        "title": "How to Build a Healthcare Robot from Simulation to Deployment with NVIDIA Isaac for Healthcare",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-10-28T20:42:35+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "329_346",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "high",
+      "similarity": 0.95917,
+      "title_similarity": 0.64286,
+      "time_difference_days": 28.0,
+      "article_a": {
+        "id": 329,
+        "title": "Tiny Agents in Python: a MCP-powered agent in ~70 lines of code",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-05-23T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 346,
+        "title": "Tiny Agents: an MCP-powered agent in 50 lines of code",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-04-25T00:00:00+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "587_595",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "very_high",
+      "similarity": 0.98591,
+      "title_similarity": 0.11111,
+      "time_difference_days": 13.0,
+      "article_a": {
+        "id": 587,
+        "title": "Patch Time Series Transformer in Hugging Face",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-02-01T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 595,
+        "title": "PatchTSMixer in HuggingFace",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-01-19T00:00:00+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "900_902",
+      "evaluation_role": "known_anchor",
+      "similarity_band": "high",
+      "similarity": 0.96519,
+      "title_similarity": 0.1875,
+      "time_difference_days": 16.0,
+      "article_a": {
+        "id": 900,
+        "title": "Distributed Training: Train BART/T5 for Summarization using 🤗 Transformers and Amazon SageMaker",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-04-08T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 902,
+        "title": "The Partnership: Amazon SageMaker and Hugging Face",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-03-23T00:00:00+00:00"
+      },
+      "expected_relationship": null,
+      "label_notes": "",
+      "human_label_confirmed": false
+    },
+    {
+      "pair_id": "678_765",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "very_high",
+      "similarity": 0.97215,
+      "title_similarity": 0.36364,
+      "time_difference_days": 197.0,
+      "article_a": {
+        "id": 678,
+        "title": "Yes, Transformers are Effective for Time Series Forecasting (+ Autoformer)",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-06-16T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 765,
+        "title": "Probabilistic Time Series Forecasting with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-12-01T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "594_677",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "very_high",
+      "similarity": 0.97681,
+      "title_similarity": 0.46154,
+      "time_difference_days": 214.0,
+      "article_a": {
+        "id": 594,
+        "title": "Fine-Tune W2V2-Bert for low-resource ASR with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-01-19T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 677,
+        "title": "Fine-Tune MMS Adapter Models for low-resource ASR",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-06-19T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "677_904",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "very_high",
+      "similarity": 0.9705,
+      "title_similarity": 0.25,
+      "time_difference_days": 829.0,
+      "article_a": {
+        "id": 677,
+        "title": "Fine-Tune MMS Adapter Models for low-resource ASR",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-06-19T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 904,
+        "title": "Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-03-12T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "677_880",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "very_high",
+      "similarity": 0.9833,
+      "title_similarity": 0.46154,
+      "time_difference_days": 581.0,
+      "article_a": {
+        "id": 677,
+        "title": "Fine-Tune MMS Adapter Models for low-resource ASR",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-06-19T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 880,
+        "title": "Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-11-15T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "594_904",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "very_high",
+      "similarity": 0.97985,
+      "title_similarity": 0.4,
+      "time_difference_days": 1043.0,
+      "article_a": {
+        "id": 594,
+        "title": "Fine-Tune W2V2-Bert for low-resource ASR with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-01-19T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 904,
+        "title": "Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-03-12T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "678_724",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "very_high",
+      "similarity": 0.97628,
+      "title_similarity": 0.23077,
+      "time_difference_days": 98.0,
+      "article_a": {
+        "id": 678,
+        "title": "Yes, Transformers are Effective for Time Series Forecasting (+ Autoformer)",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-06-16T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 724,
+        "title": "Multivariate Probabilistic Time Series Forecasting with Informer",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-03-10T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "880_904",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "very_high",
+      "similarity": 0.97538,
+      "title_similarity": 0.5,
+      "time_difference_days": 248.0,
+      "article_a": {
+        "id": 880,
+        "title": "Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-11-15T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 904,
+        "title": "Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-03-12T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "205_331",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.9535,
+      "title_similarity": 0.17647,
+      "time_difference_days": 229.11197916666666,
+      "article_a": {
+        "id": 205,
+        "title": "Introducing Falcon-H1-Arabic: Pushing the Boundaries of Arabic Language AI with Hybrid Architecture",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-01-05T09:16:51+00:00"
+      },
+      "article_b": {
+        "id": 331,
+        "title": "Falcon-Arabic: A Breakthrough in Arabic Language Models",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-05-21T06:35:36+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "315_348",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.95736,
+      "title_similarity": 0.28571,
+      "time_difference_days": 56.90920138888889,
+      "article_a": {
+        "id": 315,
+        "title": "How Long Prompts Block Other Requests - Optimizing LLM Performance",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-06-12T08:00:13+00:00"
+      },
+      "article_b": {
+        "id": 348,
+        "title": "Prefill and Decode for Concurrent Requests - Optimizing LLM Performance",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-04-16T10:10:58+00:00"
+      },
+      "expected_relationship": "related",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "769_840",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.95159,
+      "title_similarity": 0.6,
+      "time_difference_days": 194.0,
+      "article_a": {
+        "id": 769,
+        "title": "Director of Machine Learning Insights [Part 4]",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-11-23T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 840,
+        "title": "Director of Machine Learning Insights [Part 2: SaaS Edition]",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-05-13T00:00:00+00:00"
+      },
+      "expected_relationship": "related",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "464_543",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.9629,
+      "title_similarity": 0.17647,
+      "time_difference_days": 160.0,
+      "article_a": {
+        "id": 464,
+        "title": "Llama can now see and run on your device - welcome Llama 3.2",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-09-25T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 543,
+        "title": "Welcome Llama 3 - Meta's new open LLM",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-04-18T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "794_856",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.95039,
+      "title_similarity": 0.1,
+      "time_difference_days": 164.0,
+      "article_a": {
+        "id": 794,
+        "title": "Train your first Decision Transformer",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-09-08T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 856,
+        "title": "Introducing Decision Transformers on Hugging Face 🤗",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-03-28T00:00:00+00:00"
+      },
+      "expected_relationship": "related",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "488_664",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.95322,
+      "title_similarity": 0.05263,
+      "time_difference_days": 371.0,
+      "article_a": {
+        "id": 488,
+        "title": "Llama 3.1 - 405B, 70B & 8B with multilinguality and long context",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-07-23T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 664,
+        "title": "Llama 2 is here - get it on Hugging Face",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-07-18T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "464_488",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.96494,
+      "title_similarity": 0.15,
+      "time_difference_days": 64.0,
+      "article_a": {
+        "id": 464,
+        "title": "Llama can now see and run on your device - welcome Llama 3.2",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-09-25T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 488,
+        "title": "Llama 3.1 - 405B, 70B & 8B with multilinguality and long context",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-07-23T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "177_236",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.95669,
+      "title_similarity": 0.25,
+      "time_difference_days": 136.0,
+      "article_a": {
+        "id": 177,
+        "title": "LeRobot v0.5.0: Scaling Every Dimension",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-03-09T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 236,
+        "title": "LeRobot v0.4.0: Supercharging OSS Robot Learning",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-10-24T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "103_177",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.96049,
+      "title_similarity": 0.27273,
+      "time_difference_days": 120.0,
+      "article_a": {
+        "id": 103,
+        "title": "LeRobot v0.6.0: Imagine, Evaluate, Improve",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-07-07T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 177,
+        "title": "LeRobot v0.5.0: Scaling Every Dimension",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-03-09T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "425_529",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "high",
+      "similarity": 0.95584,
+      "title_similarity": 0.28571,
+      "time_difference_days": 205.0,
+      "article_a": {
+        "id": 425,
+        "title": "Welcome PaliGemma 2 – New vision language models by Google",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-12-05T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 529,
+        "title": "PaliGemma – Google's Cutting-Edge Open Vision Language Model",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-05-14T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "157_161",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.94131,
+      "title_similarity": 0.7,
+      "time_difference_days": 7.0,
+      "article_a": {
+        "id": 157,
+        "title": "Training and Finetuning Multimodal Embedding & Reranker Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-04-16T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 161,
+        "title": "Multimodal Embedding & Reranker Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-04-09T00:00:00+00:00"
+      },
+      "expected_relationship": "related",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "759_880",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.93034,
+      "title_similarity": 0.0,
+      "time_difference_days": 395.0,
+      "article_a": {
+        "id": 759,
+        "title": "A Complete Guide to Audio Datasets",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-12-15T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 880,
+        "title": "Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-11-15T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "39_223",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.93931,
+      "title_similarity": 0.35294,
+      "time_difference_days": 334.0,
+      "article_a": {
+        "id": 39,
+        "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-10-20T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 223,
+        "title": "Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-11-20T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "836_845",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.93523,
+      "title_similarity": 0.44444,
+      "time_difference_days": 14.0,
+      "article_a": {
+        "id": 836,
+        "title": "An Introduction to Q-Learning Part 1",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-05-18T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 845,
+        "title": "An Introduction to Deep Reinforcement Learning",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-05-04T00:00:00+00:00"
+      },
+      "expected_relationship": "related",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "180_193",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.9462,
+      "title_similarity": 0.23529,
+      "time_difference_days": 28.22564814814815,
+      "article_a": {
+        "id": 180,
+        "title": "PRX Part 3 — Training a Text-to-Image Model in 24h!",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-03-03T16:50:49+00:00"
+      },
+      "article_b": {
+        "id": 193,
+        "title": "Training Design for Text-to-Image Models: Lessons from Ablations",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-02-03T11:25:53+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "309_409",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.94293,
+      "title_similarity": 0.38462,
+      "time_difference_days": 167.0,
+      "article_a": {
+        "id": 309,
+        "title": "Training and Finetuning Sparse Embedding Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-07-01T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 409,
+        "title": "Train 400x faster Static Embedding Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-01-15T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "69_266",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.94031,
+      "title_similarity": 0.0,
+      "time_difference_days": 351.0,
+      "article_a": {
+        "id": 69,
+        "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-08-26T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 266,
+        "title": "mmBERT: ModernBERT goes Multilingual",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-09-09T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "357_464",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.94268,
+      "title_similarity": 0.17647,
+      "time_difference_days": 192.0,
+      "article_a": {
+        "id": 357,
+        "title": "Welcome Llama 4 Maverick & Scout on Hugging Face",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-04-05T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 464,
+        "title": "Llama can now see and run on your device - welcome Llama 3.2",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-09-25T00:00:00+00:00"
+      },
+      "expected_relationship": "new_development",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "60_175",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.93663,
+      "title_similarity": 0.0,
+      "time_difference_days": 184.0,
+      "article_a": {
+        "id": 60,
+        "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-09-10T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 175,
+        "title": "Keep the Tokens Flowing: Lessons from 16 Open-Source RL Libraries",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-03-10T00:00:00+00:00"
+      },
+      "expected_relationship": "related",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "428_580",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "moderate",
+      "similarity": 0.93793,
+      "title_similarity": 0.04348,
+      "time_difference_days": 291.0,
+      "article_a": {
+        "id": 428,
+        "title": "Investing in Performance: Fine-tune small models with LLM insights - a CFM case study",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-12-03T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 580,
+        "title": "Synthetic data: save money, time and carbon with open source",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-02-16T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "70_111",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.85748,
+      "title_similarity": 0.0,
+      "time_difference_days": 60.63488425925926,
+      "article_a": {
+        "id": 70,
+        "title": "Granite 4.2 LLMs: How They're Built",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-08-25T15:14:14+00:00"
+      },
+      "article_b": {
+        "id": 111,
+        "title": "Run a vLLM Server on HF Jobs in One Command",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-06-26T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "493_507",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.83175,
+      "title_similarity": 0.0,
+      "time_difference_days": 26.0,
+      "article_a": {
+        "id": 493,
+        "title": "How we leveraged distilabel to create an Argilla 2.0 Chatbot",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-07-16T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 507,
+        "title": "Data Is Better Together: A Look Back and Forward",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-06-20T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "401_621",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.88675,
+      "title_similarity": 0.0,
+      "time_difference_days": 461.0,
+      "article_a": {
+        "id": 401,
+        "title": "State of open video generation models in Diffusers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-01-27T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 621,
+        "title": "Exploring simple optimizations for SDXL",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-10-24T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "520_875",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.89718,
+      "title_similarity": 0.09091,
+      "time_difference_days": 902.0,
+      "article_a": {
+        "id": 520,
+        "title": "Training and Finetuning Embedding Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-05-28T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 875,
+        "title": "Training CodeParrot 🦜 from Scratch",
+        "source": "Hugging Face - Blog",
+        "published_at": "2021-12-08T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "45_828",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.89131,
+      "title_similarity": 0.0,
+      "time_difference_days": 1591.0,
+      "article_a": {
+        "id": 45,
+        "title": "Welcome FLUX.3 Image Klein in Diffusers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-10-15T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 828,
+        "title": "The Annotated Diffusion Model",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-06-07T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "157_171",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.90664,
+      "title_similarity": 0.05556,
+      "time_difference_days": 26.18175925925926,
+      "article_a": {
+        "id": 157,
+        "title": "Training and Finetuning Multimodal Embedding & Reranker Models with Sentence Transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-04-16T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 171,
+        "title": "Build a Domain-Specific Embedding Model in Under a Day",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-03-20T19:38:16+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "477_635",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.92766,
+      "title_similarity": 0.0,
+      "time_difference_days": 334.0,
+      "article_a": {
+        "id": 477,
+        "title": "A failed experiment: Infini-Attention, and why we should keep trying?",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-08-14T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 635,
+        "title": "Optimizing your LLM in production",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-09-15T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "59_199",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.84954,
+      "title_similarity": 0.11111,
+      "time_difference_days": 237.39945601851852,
+      "article_a": {
+        "id": 59,
+        "title": "Your Agent Aced the Task. Will It Do It Again?",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-09-15T16:00:44+00:00"
+      },
+      "article_b": {
+        "id": 199,
+        "title": "AssetOpsBench: Bridging the Gap Between AI Agent Benchmarks and Industrial Reality",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-01-21T06:25:31+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "70_120",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.88936,
+      "title_similarity": 0.0,
+      "time_difference_days": 68.63488425925927,
+      "article_a": {
+        "id": 70,
+        "title": "Granite 4.2 LLMs: How They're Built",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-08-25T15:14:14+00:00"
+      },
+      "article_b": {
+        "id": 120,
+        "title": "Is it agentic enough? Benchmarking open models on your own tooling",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-06-18T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "98_263",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.88934,
+      "title_similarity": 0.05263,
+      "time_difference_days": 302.0,
+      "article_a": {
+        "id": 98,
+        "title": "Profiling in PyTorch (Part 3): Attention is all you profile",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-07-10T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 263,
+        "title": "Tricks from OpenAI gpt-oss YOU 🫵 can use with transformers",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-09-11T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "635_717",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.90986,
+      "title_similarity": 0.0,
+      "time_difference_days": 163.0,
+      "article_a": {
+        "id": 635,
+        "title": "Optimizing your LLM in production",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-09-15T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 717,
+        "title": "StackLLaMA: A hands-on guide to train LLaMA with RLHF",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-04-05T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "458_644",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.8659,
+      "title_similarity": 0.0,
+      "time_difference_days": 410.0,
+      "article_a": {
+        "id": 458,
+        "title": "Faster Assisted Generation with Dynamic Speculation",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-10-08T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 644,
+        "title": "Code Llama: Llama 2 learns to code",
+        "source": "Hugging Face - Blog",
+        "published_at": "2023-08-25T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "43_339",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.87722,
+      "title_similarity": 0.0,
+      "time_difference_days": 521.3810763888889,
+      "article_a": {
+        "id": 43,
+        "title": "Apertus 1.5 Release Notes",
+        "source": "Hugging Face - Blog",
+        "published_at": "2026-10-15T09:08:45+00:00"
+      },
+      "article_b": {
+        "id": 339,
+        "title": "Vision Language Models (Better, faster, stronger)",
+        "source": "Hugging Face - Blog",
+        "published_at": "2025-05-12T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    },
+    {
+      "pair_id": "476_800",
+      "evaluation_role": "held_out_candidate",
+      "similarity_band": "lower",
+      "similarity": 0.92051,
+      "title_similarity": 0.23077,
+      "time_difference_days": 731.0,
+      "article_a": {
+        "id": 476,
+        "title": "Deploy Meta Llama 3.1 405B on Google Cloud Vertex AI",
+        "source": "Hugging Face - Blog",
+        "published_at": "2024-08-19T00:00:00+00:00"
+      },
+      "article_b": {
+        "id": 800,
+        "title": "Deploying 🤗 ViT on Vertex AI",
+        "source": "Hugging Face - Blog",
+        "published_at": "2022-08-19T00:00:00+00:00"
+      },
+      "expected_relationship": "unrelated",
+      "label_notes": "",
+      "human_label_confirmed": true
+    }
+  ],
+  "evaluation_type": "human_confirmed_held_out_pair_evaluation",
+  "labeling_completed_at": "2026-12-04",
+  "labeling_notes": "All 41 held-out labels were explicitly confirmed by the user in six batches. The 9 known anchors remain unlabeled here and are reserved for separate sanity checks."
+}

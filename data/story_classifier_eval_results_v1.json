@@ -1,0 +1,698 @@
+{
+  "sample_version": "2026-12-04-v1",
+  "classifier_prompt_version": "2026-12-04-v1",
+  "evaluation_type": "held_out_pair_classifier_evaluation",
+  "database_modified": false,
+  "results": [
+    {
+      "pair_id": "678_765",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.85,
+      "reasoning": "Both articles are technical blog posts published by Hugging Face discussing time series forecasting with Transformer models. However, they cover entirely different topics and models within the broader domain. Article A focuses on discussing whether Transformers are effective for time series forecasting, comparing them against the DLinear model, and introducing the Autoformer model. Article B focuses specifically on probabilistic time series forecasting using the vanilla Transformer architecture and demonstrates how to train it on the tourism_monthly dataset from the Monash Time Series Forecasting repository. They are separate tutorials/technical overviews covering different papers and implementations rather than parts of the same specific story or a direct new development.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A discusses the Autoformer model, DLinear, and the AAAI 2023 paper questioning Transformer effectiveness.",
+        "Article B covers vanilla Transformer probabilistic forecasting using the tourism_monthly dataset from the Monash repository.",
+        "Article A was published in June 2023, whereas Article B was published in December 2022 on the same blog platform but covers a different technical focus."
+      ],
+      "similarity": 0.97215,
+      "similarity_band": "very_high",
+      "status": "success"
+    },
+    {
+      "pair_id": "594_677",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Both articles are separate Hugging Face blog posts detailing how to fine-tune different speech recognition models (Wav2Vec2-BERT versus MMS Adapter Models) on low-resource ASR datasets. While Article A mentions being inspired by earlier tutorials that include the MMS adapter post, they are distinct technical guides targeting different model architectures released at different times (January 2024 versus June 2023) and do not belong to the same specific story or project announcement.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Fine-Tune W2V2-Bert for low-resource ASR with 🤗 Transformers",
+        "Fine-Tune MMS Adapter Models for low-resource ASR",
+        "Published: 2024-01-19T00:00:00+00:00",
+        "Published: 2023-06-19T00:00:00+00:00"
+      ],
+      "similarity": 0.97681,
+      "similarity_band": "very_high",
+      "status": "success"
+    },
+    {
+      "pair_id": "677_904",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Article A is a Hugging Face tutorial from June 2023 on fine-tuning Massive Multilingual Speech (MMS) Adapter models for low-resource ASR. Article B is a separate Hugging Face tutorial from March 2021 on fine-tuning Wav2Vec2 for English ASR. Although Article A mentions Wav2Vec2 and builds on general concepts or prior tutorials in the same technical domain (speech recognition), they are distinct tutorial guides for different model releases and datasets rather than parts of the same specific story or project milestone.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A: Fine-Tune MMS Adapter Models for low-resource ASR (published June 2023)",
+        "Article B: Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers (published March 2021)",
+        "Article A focuses on MMS Adapter training for low-resource languages using Common Voice data",
+        "Article B focuses on fine-tuning Wav2Vec2 without a language model using the Timit dataset"
+      ],
+      "similarity": 0.9705,
+      "similarity_band": "very_high",
+      "status": "success"
+    },
+    {
+      "pair_id": "677_880",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article A explicitly states that it is an improved version of and strongly inspired by Article B ('Fine-tuning XLS-R on Multi-Lingual ASR'). Article A covers the newer Massive Multilingual Speech (MMS) Adapter models which serve as a subsequent evolution and successor framework to the XLS-R model covered in Article B, materially advancing the storyline of fine-tuning multilingual speech recognition models using Hugging Face transformers.",
+      "shared_story": "Fine-tuning multilingual speech recognition models (evolving from XLSR/XLS-R to MMS Adapter models) on Hugging Face",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "New (06/2023): This blog post is strongly inspired by 'Fine-tuning XLS-R on Multi-Lingual ASR' and can be seen as an improved version of it.",
+        "Meta AI's most recent release, Massive Multilingual Speech (MMS)... takes multi-lingual speech representations to a new level.",
+        "For low-resource languages, we strongly recommend using MMS' Adapter training as opposed to fine-tuning the whole model as is done in 'Fine-tuning XLS-R on Multi-Lingual ASR'."
+      ],
+      "similarity": 0.9833,
+      "similarity_band": "very_high",
+      "status": "success"
+    },
+    {
+      "pair_id": "594_904",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Both articles are tutorial blog posts published by Hugging Face on fine-tuning speech recognition models using the Transformers library. However, Article A focuses on fine-tuning the newer Wav2Vec2-BERT model for low-resource Mongolian ASR using Common Voice, while Article B focuses on fine-tuning the older original Wav2Vec2 model for English ASR using the Timit dataset. They are separate tutorial guides covering different models, datasets, languages, and publication dates (separated by nearly three years), meaning they do not belong to the same specific story or event.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A covers fine-tuning Wav2Vec2-BERT (facebook/w2v-bert-2.0) on Mongolian ASR using Common Voice 16.0.",
+        "Article B covers fine-tuning the original Wav2Vec2 on English ASR using the Timit dataset.",
+        "Article A was published in January 2024, whereas Article B was published in March 2021."
+      ],
+      "similarity": 0.97985,
+      "similarity_band": "very_high",
+      "status": "success"
+    },
+    {
+      "pair_id": "678_724",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "related",
+      "confidence": 0.85,
+      "reasoning": "Both articles are technical blog posts from the same publisher (Hugging Face) discussing time-series forecasting models (Informer, Autoformer, and vanilla Transformers) integrated into the Hugging Face library. Article B introduces the Informer model and multivariate probabilistic forecasting, while Article A references the Informer and introduces Autoformer and DLinear models. They form part of the same educational series on time-series transformer models on the Hugging Face blog, although they cover slightly different model releases and technical tutorials.",
+      "shared_story": "Hugging Face blog series on implementing and benchmarking time-series transformer models such as Informer and Autoformer",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Source: Hugging Face - Blog for both articles",
+        "Article A discusses: In this post, we discuss the question: Are Transformers Effective for Time Series Forecasting? (AAAI 2023)... Afterwards, we will introduce the Autoformer model",
+        "Article B discusses: In this post we introduce the Informer model (Zhou, Haoyi, et al., 2021)... We will show how to use the Informer model for the multivariate probabilistic forecasting task"
+      ],
+      "similarity": 0.97628,
+      "similarity_band": "very_high",
+      "status": "success"
+    },
+    {
+      "pair_id": "880_904",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Both articles are Hugging Face tutorials demonstrating how to fine-tune speech recognition models using the Transformers library. However, Article A focuses on fine-tuning XLS-R (the successor to Wav2Vec2) on the Turkish Common Voice dataset, whereas Article B focuses on fine-tuning the original Wav2Vec2 model on the English Timit dataset. They are separate tutorial guides covering different models and datasets, meaning they do not belong to the same specific story or event.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A discusses fine-tuning XLS-R for Multi-Lingual ASR on the Turkish Common Voice dataset.",
+        "Article B discusses fine-tuning the original Wav2Vec2 model for English ASR on the Timit dataset."
+      ],
+      "similarity": 0.97538,
+      "similarity_band": "very_high",
+      "status": "success"
+    },
+    {
+      "pair_id": "205_331",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 0.98,
+      "reasoning": "Article B introduces Falcon-Arabic, a 7B parameter model built on the Falcon 3 architecture. Article A explicitly builds upon this earlier release, announcing Falcon-H1-Arabic as the evolution from Falcon-Arabic and introducing a new hybrid Mamba-Transformer architecture and expanded model sizes (3B, 7B, 34B). Article A directly references the earlier launch: 'When we launched Falcon-Arabic a few months ago... We didn't just want to make incremental improvements, we wanted to fundamentally rethink our approach. The result is Falcon-H1-Arabic.' This establishes a clear chronological and developmental progression where Article A is a direct, meaningful later development of the story introduced in Article B.",
+      "shared_story": "The creation and subsequent architectural evolution of the Falcon-Arabic language model family by Hugging Face and TII, progressing from Falcon-Arabic to the newer Falcon-H1-Arabic.",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Article B introduces Falcon-Arabic as a 7B parameter Language Model built on the Falcon 3 architecture.",
+        "Article A states: 'Building on Success: The Evolution from Falcon-Arabic... When we launched Falcon-Arabic a few months ago, the response from the community was both humbling and enlightening.'",
+        "Article A announces Falcon-H1-Arabic as the next-generation successor featuring a Hybrid Mamba-Transformer Architecture and scales of 3B, 7B, and 34B parameters."
+      ],
+      "similarity": 0.9535,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "315_348",
+      "expected_relationship": "related",
+      "predicted_relationship": "related",
+      "confidence": 0.95,
+      "reasoning": "Both articles are parts of the same official multi-part editorial series on LLM performance published on the Hugging Face blog by TNG. Article B is explicitly titled 'Prefill and Decode for Concurrent Requests - Optimizing LLM Performance' and serves as an earlier part of the series, while Article A explicitly references the previous parts ('In the previous part of our series on LLM performance...') and discusses subsequent optimizations like handling long prompts and disaggregated prefill. They are distinct articles belonging to the same concrete editorial series and project storytelling context.",
+      "shared_story": "A multi-part blog post series on optimizing LLM performance, specifically focusing on prefill and decode phases for concurrent requests on a GPU cluster.",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "In the previous part of our series on LLM performance, we looked into the differences between the prefill and decode phases...",
+        "Prefill and Decode for Concurrent Requests - Optimizing LLM Performance",
+        "How Long Prompts Block Other Requests - Optimizing LLM Performance"
+      ],
+      "similarity": 0.95736,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "769_840",
+      "expected_relationship": "related",
+      "predicted_relationship": "related",
+      "confidence": 0.9,
+      "reasoning": "Both articles are part of the exact same named editorial series published by Hugging Face ('Director of Machine Learning Insights'). Article A is Part 4 and Article B is Part 2 (SaaS Edition). They share the same format, publishing platform, and overarching concept of interviewing industry leaders in machine learning, connecting them to the same specific recurring editorial initiative.",
+      "shared_story": "Director of Machine Learning Insights interview series by Hugging Face",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Welcome back to our Director of ML Insights Series!",
+        "Director of Machine Learning Insights [Part 4]",
+        "Director of Machine Learning Insights [Part 2: SaaS Edition]"
+      ],
+      "similarity": 0.95159,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "464_543",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article A introduces Llama 3.2, which represents a direct and meaningful later generation and expansion of the Llama model family initially released with Llama 3 as covered in Article B. The articles discuss sequential, major product iterations from the same organization (Meta), where Llama 3.2 builds directly upon the architectural foundations and lineage established in earlier Llama releases.",
+      "shared_story": "Meta's release of successive Llama model iterations and ecosystem integration on Hugging Face",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Article A announces Llama 3.2 as the next iteration of the Llama collection including multimodal and small models.",
+        "Article B announces the earlier Llama 3 release as the next iteration of the open-access Llama family.",
+        "Both articles are release announcements by Hugging Face covering Meta's sequence of Llama models."
+      ],
+      "similarity": 0.9629,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "794_856",
+      "expected_relationship": "related",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article B announces the initial release and integration of Decision Transformers into the Hugging Face library on March 28, 2022. Article A, published later on September 8, 2022, explicitly references this previous announcement ('In a previous post, we announced the launch of Decision Transformers') and provides a follow-up tutorial on how to train a Decision Transformer model from scratch. This represents a clear later development and instructional advancement of the specific initiative introduced in Article B.",
+      "shared_story": "The integration and usage of Decision Transformers in the Hugging Face transformers library",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "In a previous post, we announced the launch of Decision Transformers in the transformers library.",
+        "And today we are happy to announce that we integrated the Decision Transformer, an Offline Reinforcement Learning method, into the 🤗 transformers library and the Hugging Face Hub.",
+        "So today, you’ll learn to train your first Offline Decision Transformer model from scratch to make a half-cheetah run."
+      ],
+      "similarity": 0.95039,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "488_664",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article A reports on the release of Llama 3.1, while Article B reports on the release of its predecessor, Llama 2. Llama 3.1 represents a direct successor version and a meaningful later development in Meta's Llama model series, materially advancing the specific product line introduced in earlier iterations.",
+      "shared_story": "Meta's release of the Llama model family",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Llama 3.1 - 405B, 70B & 8B with multilinguality and long context",
+        "Today we welcome the next iteration of the Llama family to Hugging Face.",
+        "Llama 2 is a family of state-of-the-art open-access large language models released by Meta today"
+      ],
+      "similarity": 0.95322,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "464_488",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article A reports on the release of Llama 3.2 by Meta, introducing multimodal vision models and small on-device text models as the next generation in the Llama collection. Article B reports on the earlier release of Llama 3.1. Llama 3.2 is a direct successor model family that materially advances the Llama project storyline established in Article B.",
+      "shared_story": "Meta's release of the Llama model series, specifically advancing from Llama 3.1 to Llama 3.2.",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Llama 3.2 is out! Today, we welcome the next iteration of the Llama collection to Hugging Face.",
+        "Llama 3.1 is out! Today we welcome the next iteration of the Llama family to Hugging Face."
+      ],
+      "similarity": 0.96494,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "177_236",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article A details the release of LeRobot v0.5.0, directly succeeding the release of LeRobot v0.4.0 covered in Article B. Article A explicitly notes that v0.5.0 builds upon the prior version ('its biggest release yet — expanding in every direction at once' with over 200 merged PRs since v0.4.0), making it a clear, material later development of the same ongoing open-source robotics project storyline.",
+      "shared_story": "LeRobot software library releases (transitioning from v0.4.0 to v0.5.0 by Hugging Face)",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Article A: LeRobot v0.5.0: Scaling Every Dimension",
+        "Article A: With over 200 merged PRs and over 50 new contributors since v0.4.0, LeRobot v0.5.0 is our biggest release yet",
+        "Article B: LeRobot v0.4.0: Supercharging OSS Robot Learning",
+        "Article B: LeRobot v0.4.0 delivers a major upgrade for open-source robotics"
+      ],
+      "similarity": 0.95669,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "103_177",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 1.0,
+      "reasoning": "Article A reports on the release of LeRobot v0.6.0, while Article B reports on the earlier release of LeRobot v0.5.0 from the same project (Hugging Face LeRobot). Version 0.6.0 directly succeeds version 0.5.0, introducing newer model integrations, reward models, benchmarks, and dataset features that advance the software ecosystem covered in the previous release.",
+      "shared_story": "The release and ongoing development of the Hugging Face LeRobot open-source robot learning library, specifically progressing from version 0.5.0 to version 0.6.0.",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Article A: LeRobot v0.6.0: Imagine, Evaluate, Improve",
+        "Article B: LeRobot v0.5.0: Scaling Every Dimension",
+        "Article A discusses new features in v0.6.0 building upon previous robotics framework updates.",
+        "Article B establishes the foundational v0.5.0 release of the same library."
+      ],
+      "similarity": 0.96049,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "425_529",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article A announces the release of PaliGemma 2, a new iteration of Google's vision-language model that directly succeeds the original PaliGemma model introduced in Article B. Article A explicitly builds on the predecessor by upgrading the text decoder to Gemma 2 and introducing larger parameter variants (3B, 10B, and 28B compared to the original 3B variant), thereby materially advancing the specific product storyline.",
+      "shared_story": "The release and subsequent evolution of Google's PaliGemma vision-language model family",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Article A: Welcome PaliGemma 2 – New vision language models by Google",
+        "Article B: PaliGemma – Google's Cutting-Edge Open Vision Language Model",
+        "Article A: PaliGemma 2 is a new iteration of the PaliGemma vision language model released by Google in May.",
+        "Article A: Like its predecessor, PaliGemma 2 uses the same powerful SigLIP for vision, but it upgrades to the latest Gemma 2 for the text decoder part."
+      ],
+      "similarity": 0.95584,
+      "similarity_band": "high",
+      "status": "success"
+    },
+    {
+      "pair_id": "759_880",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.9,
+      "reasoning": "Both articles are technical blog posts published by Hugging Face concerning the use of the `datasets` and `transformers` libraries for audio machine learning tasks. However, Article A is a general guide on how to browse, discover, and load various audio datasets using the `datasets` library, while Article B is a specific tutorial detailing how to fine-tune the XLS-R/Wav2Vec2 model for low-resource automatic speech recognition using Turkish Common Voice data. They are separate instructional tutorials focusing on different tasks and topics within the same broader technical domain, not parts of the same specific story or sequence.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A focuses on demonstrating how to explore and load audio datasets like GigaSpeech using the 🤗 Datasets library.",
+        "Article B focuses on fine-tuning the XLS-R model for multi-lingual ASR using Turkish Common Voice data with 🤗 Transformers.",
+        "Both are standalone technical tutorials/guides published on the Hugging Face blog covering different aspects of audio machine learning."
+      ],
+      "similarity": 0.93034,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "39_223",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 1.0,
+      "reasoning": "Article B announces the initial introduction of AnyLanguageModel as a pre-1.0 Swift package, while Article A reports on the subsequent 1.0 release one year later, detailing feature additions, upgraded support for local and hosted providers, and project milestones that directly advance the storyline from the initial announcement.",
+      "shared_story": "AnyLanguageModel Swift package release and ongoing development",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Today we're announcing AnyLanguageModel, a Swift package that provides a drop-in replacement for Apple's Foundation Models framework",
+        "A year and dozens of releases later, AnyLanguageModel 1.0 is out, along with swift-huggingface 1.0 and swift-xet 1.0"
+      ],
+      "similarity": 0.93931,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "836_845",
+      "expected_relationship": "related",
+      "predicted_relationship": "related",
+      "confidence": 0.95,
+      "reasoning": "Both articles are distinct, sequential chapters/units belonging to the exact same educational resource: the Hugging Face Deep Reinforcement Learning Class. Article A covers Q-Learning (Unit 2, part 1), while Article B covers the introduction to Deep Reinforcement Learning (Chapter 1). They share a concrete project identity and editorial context as part of the same free online course syllabus.",
+      "shared_story": "Hugging Face Deep Reinforcement Learning Class course units",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Unit 2, part 1 of the Deep Reinforcement Learning Class with Hugging Face",
+        "Chapter 1 of the Deep Reinforcement Learning Class with Hugging Face",
+        "This article is part of the Deep Reinforcement Learning Class. A free course from beginner to expert."
+      ],
+      "similarity": 0.93523,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "180_193",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article A is explicitly titled 'PRX Part 3 — Training a Text-to-Image Model in 24h!' and refers back to previous posts, while Article B is titled 'Training Design for Text-to-Image Models: Lessons from Ablations' and is explicitly identified as 'the second part of our series on training efficient text-to-image models from scratch'. Furthermore, Article B explicitly states: 'In the next post, we will publish the full training recipe as code, including the experiments in this post. We will also run and report on a public 'speedrun' where we put the best pieces together into a single configuration', which precisely describes the 24-hour speedrun and combined training recipe reported in Article A. Therefore, Article A represents a direct later development and continuation of the specific PRX model training series introduced in Article B.",
+      "shared_story": "The development, ablation studies, and final 24-hour training speedrun of the open-source PRX text-to-image foundation model by Hugging Face.",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "In the last two posts (Part 1 and Part 2), we explored a wide range of architectural and training tricks for diffusion models... In this post, we want to answer a much more practical question: What happens when we combine all the tricks that worked?",
+        "This speedrun is not just a fun experiment. It will likely serve as the foundation for our large-scale training recipe going forward.",
+        "This is the second part of our series on training efficient text-to-image models from scratch.",
+        "In the next post, we will publish the full training recipe as code, including the experiments in this post. We will also run and report on a public 'speedrun' where we put the best pieces together into a single configuration"
+      ],
+      "similarity": 0.9462,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "309_409",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Both articles are technical blog posts published by Hugging Face concerning the Sentence Transformers library, but they discuss completely different types of embedding models and distinct releases or tutorials. Article A is about training and finetuning sparse embedding models (specifically SPLADE-based models), whereas Article B is about training static embedding models (such as Model2Vec-based or retrieval/similarity models with Matryoshka Representation Learning). They share a library and a publisher, but they address entirely separate research efforts, tutorials, and model architectures rather than the same specific story or sequence of developments.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A focuses on sparse embedding models and shows how to finetune a sparse encoder using Sentence Transformers.",
+        "Article B focuses on static embedding models and introduces a method to train static embedding models 100x to 400x faster.",
+        "The two articles cover different technical topics within the same library framework, representing separate tutorials or releases."
+      ],
+      "similarity": 0.94293,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "69_266",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Article A discusses training and finetuning multi-vector embedding models (ColBERT-style late interaction) using the Sentence Transformers library, including a specific medical retrieval example. Article B introduces mmBERT, a massively multilingual encoder model built on ModernBERT. Although both articles are Hugging Face blog posts related to transformer models, they cover entirely distinct model releases, research efforts, and technical tasks (retrieval fine-tuning vs. multilingual pre-training). They do not belong to the same specific story.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A: Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+        "Article B: mmBERT: ModernBERT goes Multilingual"
+      ],
+      "similarity": 0.94031,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "357_464",
+      "expected_relationship": "new_development",
+      "predicted_relationship": "unrelated",
+      "confidence": 1.0,
+      "reasoning": "Article A discusses the release and integration of Llama 4 models (Maverick and Scout) on Hugging Face in April 2025, whereas Article B discusses the entirely separate release of Llama 3.2 models in September 2024. Although both articles are from the same source publisher (Hugging Face) and cover different generations of Meta's Llama model family, they represent distinct product releases and stories separated by major version numbers and several months of time.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A covers Llama 4 Maverick and Scout released on 2025-04-05.",
+        "Article B covers Llama 3.2 released on 2024-09-25."
+      ],
+      "similarity": 0.94268,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "60_175",
+      "expected_relationship": "related",
+      "predicted_relationship": "related",
+      "confidence": 0.85,
+      "reasoning": "Article B surveys 16 open-source RL libraries to design a new asynchronous trainer for Hugging Face TRL, discussing the architectural need for disaggregated inference and training. Article A is a direct follow-up technical blog post detailing the implementation of that specific async trainer (AsyncGRPOTrainer with LoRA across HF Jobs, using TRL v1.14) that was motivated and guided by the survey and design principles established around TRL's async development. They are distinct pieces of coverage connected to the same project and feature rollout.",
+      "shared_story": "Development and implementation of asynchronous RL training (AsyncGRPOTrainer) in Hugging Face TRL",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Article B: We are developing a new async trainer for TRL, one of the most widely used libraries for model post-training.",
+        "Article A: LoRA support recently landed in TRL's AsyncGRPOTrainer with PR #7017, and ships with TRL v1.14.",
+        "Article A: AsyncGRPOTrainer can now train a LoRA adapter and sync only that adapter to vLLM (TRL v1.14)."
+      ],
+      "similarity": 0.93663,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "428_580",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.9,
+      "reasoning": "Both articles are technical blog posts published by Hugging Face discussing the use of LLMs for generating synthetic data and fine-tuning smaller models in a financial context. However, they describe distinct case studies by different teams or with different goals: Article A focuses on Named Entity Recognition (NER) using Llama 3.1 for Capital Fund Management (CFM), while Article B discusses a sentiment analysis case study using open-source models like Mixtral. They share a broad technical domain and methodology, but do not belong to the same specific story or project milestone.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A: Investing in Performance: Fine-tune small models with LLM insights - a CFM case study",
+        "Article B: Synthetic data: save money, time and carbon with open source"
+      ],
+      "similarity": 0.93793,
+      "similarity_band": "moderate",
+      "status": "success"
+    },
+    {
+      "pair_id": "70_111",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 1.0,
+      "reasoning": "Article A is a technical blog post detailing how IBM's Granite 4.2 reasoning model family was built, covering its architecture, pre-training, and SFT data preparation. Article B is a technical tutorial and guide on how to run a vLLM server on Hugging Face Jobs using models like Qwen3. While both articles are published on the Hugging Face blog and discuss language models and vLLM serving, they describe completely distinct projects, models, and topics without any shared specific story or event connecting them.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A discusses the Granite 4.2 reasoning model family built by IBM.",
+        "Article B is a tutorial on running vLLM servers on Hugging Face Jobs referencing Qwen models."
+      ],
+      "similarity": 0.85748,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "493_507",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "related",
+      "confidence": 0.85,
+      "reasoning": "Both articles originate from the Hugging Face blog and involve Argilla and community-driven dataset creation tools. Article B discusses the broader 'Data Is Better Together' (DIBT) initiative involving Hugging Face and Argilla, which includes cookbook and domain-specific dataset efforts. Article A is a specific technical tutorial demonstrating how to use distilabel and Argilla 2.0 to create a domain-specific chatbot and dataset, falling directly under the cookbook and domain-specific efforts highlighted in Article B.",
+      "shared_story": "The collaboration between Hugging Face and Argilla around the Data Is Better Together initiative and its related tools and cookbooks for dataset creation.",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A discusses building a chatbot and synthetic dataset using Argilla 2.0 and distilabel.",
+        "Article B discusses the Data Is Better Together initiative as a collaboration between Hugging Face and Argilla.",
+        "Article B mentions cookbook efforts such as Domain Specific datasets to bootstrap the creation of more domain-specific datasets."
+      ],
+      "similarity": 0.83175,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "401_621",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "The two articles are distinct technical blog posts published by Hugging Face about different machine learning modalities and model releases. Article A discusses the state of open-source video generation models and how to use them with the Diffusers library, referencing models like LTX-Video. Article B, published more than a year earlier, discusses inference optimizations specifically for Stability AI's Stable Diffusion XL (SDXL) image generation model. Although both tutorials use the Hugging Face Diffusers library, they cover completely different models and distinct specific topics.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A focuses on video generation models and demonstrates the LTX-Video pipeline in Diffusers.",
+        "Article B focuses exclusively on optimizing SDXL image generation for speed and memory.",
+        "The articles were published more than a year apart (October 2023 versus January 2025)."
+      ],
+      "similarity": 0.88675,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "520_875",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 1.0,
+      "reasoning": "Both articles are technical blog posts published by Hugging Face about different machine learning topics. Article A discusses training and finetuning embedding models using the Sentence Transformers library, while Article B discusses training a Python code generation model called CodeParrot from scratch. Although they share a publisher and technical domain (Hugging Face ecosystem and model training), they cover completely different projects and tasks without any shared specific story or developmental continuity.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A focuses on Sentence Transformers for embedding models and semantic similarity.",
+        "Article B focuses on training CodeParrot from scratch for Python code generation.",
+        "Both articles are independent technical tutorials published years apart."
+      ],
+      "similarity": 0.89718,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "45_828",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 1.0,
+      "reasoning": "Article A announces the release of the open image generation model FLUX.3 Image Klein by Black Forest Labs in 2026, detailing its features and integration into Hugging Face's Diffusers library. Article B is an educational tutorial from 2022 explaining the mathematics and implementation of basic Denoising Diffusion Probabilistic Models (DDPMs) in PyTorch. Although both touch upon the broad technical domain of diffusion models and are hosted on the Hugging Face blog, they discuss completely different models, software versions, and topics separated by several years, making them entirely unrelated specific stories.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A: Black Forest Labs has released FLUX.3 Image Klein, an open image generation model integrated into Diffusers from day one",
+        "Article B: In this blog post, we'll take a deeper look into Denoising Diffusion Probabilistic Models (also known as DDPMs)",
+        "Article A publication date: 2026-10-15",
+        "Article B publication date: 2022-06-07"
+      ],
+      "similarity": 0.89131,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "157_171",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Both articles are technical blog posts published on the Hugging Face blog about fine-tuning embedding models for retrieval-augmented generation (RAG) systems. However, they describe completely separate tutorials, tools, and workflows. Article A focuses on multimodal embedding models and rerankers using the Sentence Transformers library, specifically walking through the fine-tuning of Qwen/Qwen3-VL-Embedding-2B for Visual Document Retrieval. Article B focuses on text-only domain-specific embedding models using NVIDIA's NeMo ecosystem, synthetic data generation, and fine-tuning Llama-Nemotron-Embed-1B-v2. They are separate guides addressing different technology stacks and are not part of the same specific story or project.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A discusses multimodal embedding models with Sentence Transformers, specifically Qwen/Qwen3-VL-Embedding-2B.",
+        "Article B discusses text-only embedding models using NVIDIA NeMo tools, specifically Llama-Nemotron-Embed-1B-v2.",
+        "The articles cover distinct software libraries, tools, and workflows published nearly a month apart."
+      ],
+      "similarity": 0.90664,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "477_635",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 1.0,
+      "reasoning": "Article A is a technical blog post detailing an experimental attempt to reproduce Google's Infini-attention method. Article B is a general tutorial and guide on optimizing large language models for production inference using techniques like lower precision, Flash Attention, and architectural innovations. Although both are published on the Hugging Face blog and discuss attention mechanisms and LLM efficiency, they address entirely different topics, timelines, and specific subjects without any shared story or direct continuity.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A focuses specifically on reproducing and evaluating the Infini-attention paper.",
+        "Article B is a broad guide on optimizing LLMs in production covering precision, Flash Attention, and architectures."
+      ],
+      "similarity": 0.92766,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "59_199",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Article A discusses agent consistency, evaluating run-to-run variability and introducing consistency guidelines built on top of the ALTK-Evolve system and Consistency Analyzer. Article B introduces AssetOpsBench, a benchmark and evaluation system designed for agentic AI in industrial Asset Lifecycle Management with multi-agent coordination. Although both articles are blog posts from Hugging Face concerning AI agents, they focus on entirely different research efforts, topics, and systems without any shared story or storyline.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A focuses on agent consistency, the consistency gap, and the Consistency Analyzer built on top of ALTK-Evolve.",
+        "Article B introduces AssetOpsBench, a comprehensive benchmark and evaluation system for agentic AI in industrial Asset Lifecycle Management."
+      ],
+      "similarity": 0.84954,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "70_120",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.9,
+      "reasoning": "Article A is a technical blog post detailing the architecture, training strategy, and post-training of the IBM Granite 4.2 reasoning model family. Article B is a general blog post about benchmarking open models (using the transformers library) on tool-use and agentic tasks. While both are technical blog posts hosted on Hugging Face that touch upon agentic workflows and models, they discuss completely separate projects, tools, and releases. There is no shared specific story, project milestone, or direct continuity connecting them.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A describes the build of the Granite 4.2 reasoning model family by IBM.",
+        "Article B describes a benchmarking framework and harness for evaluating open models using tools like transformers and the pi coding agent."
+      ],
+      "similarity": 0.88936,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "98_263",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Both articles are technical blog posts published by Hugging Face discussing PyTorch performance optimizations and kernels, but they belong to entirely different stories. Article A is part 3 of an editorial series specifically about 'Profiling in PyTorch', focusing on analyzing attention mechanisms and profiler traces. Article B is an announcement and guide about integrating OpenAI's 'gpt-oss' model release into the transformers library, covering MXFP4 quantization, zero-build kernels, and model deployment. While both mention concepts like kernels and attention, they cover distinct projects and topics.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A is titled 'Profiling in PyTorch (Part 3): Attention is all you profile' and focuses on reading profiler traces.",
+        "Article B is titled 'Tricks from OpenAI gpt-oss YOU 🫵 can use with transformers' and focuses on supporting OpenAI's gpt-oss model release."
+      ],
+      "similarity": 0.88934,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "635_717",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Both articles are technical blog posts published by Hugging Face concerning large language models, but they address entirely separate topics. Article A focuses on optimizing LLM inference performance in production using techniques like lower precision, Flash Attention, and specialized architectures. Article B is a guide on training a LLaMA model using Reinforcement Learning from Human Feedback (RLHF) on the Stack Exchange dataset. They are distinct tutorials/guides rather than parts of the same specific story or subsequent developments of one another.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A: Optimizing your LLM in production (Inference optimization, lower precision, Flash Attention)",
+        "Article B: StackLLaMA: A hands-on guide to train LLaMA with RLHF (Supervised Fine-tuning, reward modeling, RLHF)"
+      ],
+      "similarity": 0.90986,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "458_644",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 1.0,
+      "reasoning": "Article A discusses a feature release called dynamic speculative decoding in Hugging Face Transformers version 4.45.0 for accelerating text generation. Article B discusses the launch and integration of Code Llama into the Hugging Face ecosystem in August 2023. Although both are blog posts published by Hugging Face about machine learning and language models, they cover entirely separate events, features, and releases separated by over a year.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A: Faster Assisted Generation with Dynamic Speculation, released in Transformers 4.45.0 on 2024-10-08.",
+        "Article B: Code Llama: Llama 2 learns to code, released on 2023-08-25."
+      ],
+      "similarity": 0.8659,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "43_339",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 0.95,
+      "reasoning": "Article A is a specific release announcement and technical summary for Apertus 1.5 by Hugging Face, detailing its multimodal capabilities, training stages, and evaluation schemas. Article B is a broad, retrospective review blog post by Hugging Face summarizing the state of Vision Language Models over the preceding year, mentioning various models like LLaVA, Qwen 2.5 Omni, Kimi-VL, and SmolVLM. Although both articles are published on the Hugging Face blog, they discuss completely different topics: one is a product release note for a specific model version, and the other is an industry-wide survey of VLM trends. They do not belong to the same specific story.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A is titled 'Apertus 1.5 Release Notes' and focuses exclusively on the release of Apertus 1.5 models.",
+        "Article B is titled 'Vision Language Models (Better, faster, stronger)' and serves as a retrospective overview of trends across many different models in the VLM ecosystem over the past year."
+      ],
+      "similarity": 0.87722,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "476_800",
+      "expected_relationship": "unrelated",
+      "predicted_relationship": "unrelated",
+      "confidence": 1.0,
+      "reasoning": "Article A provides a tutorial and guide on deploying Meta's Llama 3.1 405B model on Google Cloud Vertex AI using Hugging Face tools, published in August 2024. Article B provides a guide on deploying the Vision Transformer (ViT) model on Vertex AI, published in August 2022. Although both articles share the same publisher (Hugging Face Blog) and discuss deploying machine learning models to Google Cloud Vertex AI, they concern entirely different models (Llama 3.1 vs. ViT), different model modalities (text LLM vs. vision), different frameworks, and were published two years apart. They represent separate tutorial pieces rather than parts of the same specific story or sequence of developments.",
+      "shared_story": "",
+      "temporal_direction": "not_applicable",
+      "supporting_evidence": [
+        "Article A discusses deploying Meta Llama 3.1 405B on Google Cloud Vertex AI.",
+        "Article B discusses deploying Vision Transformers (ViT) on Vertex AI.",
+        "Article A was published on 2024-08-19, while Article B was published on 2022-08-19."
+      ],
+      "similarity": 0.92051,
+      "similarity_band": "lower",
+      "status": "success"
+    },
+    {
+      "pair_id": "157_161",
+      "expected_relationship": "related",
+      "predicted_relationship": "new_development",
+      "confidence": 0.95,
+      "reasoning": "Article B introduces the new multimodal capabilities of the Sentence Transformers library in version v5.4, covering usage and inference. Article A is an explicitly linked companion blog post published a week later that shows how to train and finetune these exact multimodal models on custom data. Article A explicitly references Article B ('In my previous blogpost, I introduced the new multimodal capabilities...'), establishing a clear directional continuation and evolution of the same story.",
+      "shared_story": "The introduction and subsequent training guide for multimodal embedding and reranker models in the Sentence Transformers library.",
+      "temporal_direction": "b_to_a",
+      "supporting_evidence": [
+        "Article A: In my previous blogpost, I introduced the new multimodal capabilities, showing how to use embedding and reranker models that handle text, images, audio, and video.",
+        "Article A: In this blogpost, I'll show you how to train or finetune these multimodal models on your own data.",
+        "Article B: If you want to train your own multimodal models, check out the companion blogpost: Training and Finetuning Multimodal Embedding & Reranker Models with Sentence Transformers."
+      ],
+      "similarity": 0.94131,
+      "similarity_band": "moderate",
+      "status": "success"
+    }
+  ]
+}
