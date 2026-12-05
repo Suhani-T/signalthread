@@ -5,8 +5,11 @@ from sqlmodel import Session, select
 
 from backend.app.database.connection import engine
 from backend.app.database.models import Article
-from backend.app.intelligence.summarizer import enrich_article
 
+from backend.app.intelligence.summarizer import (
+    enrich_article,
+    ENRICHMENT_PROMPT_VERSION,
+)
 
 BATCH_SIZE = 25
 REQUEST_DELAY = 5
@@ -60,6 +63,8 @@ def main():
                 article.entities = enrichment.entities
                 article.importance_score = enrichment.importance_score
 
+                article.enrichment_prompt_version = ENRICHMENT_PROMPT_VERSION
+                
                 session.add(article)
                 session.commit()
 

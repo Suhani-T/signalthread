@@ -3,11 +3,14 @@ from pydantic import BaseModel, Field
 
 from google.genai import types
 
+import time 
+
 from backend.app.intelligence.gemini_client import (
     get_gemini_client,
     get_gemini_model,
 )
 
+ENRICHMENT_PROMPT_VERSION = "2026-12-03-v1"
 
 class ArticleEnrichment(BaseModel):
     """Validated AI-generated metadata for an article."""
@@ -68,6 +71,70 @@ def prepare_article_text(article):
 
     return "\n\n".join(parts)[:18000]
 
+RETRYABLE_STATUS_CODES = {
+    408,
+    429,
+    500,
+    502,
+    503,
+    504,
+}
+
+RETRY_DELAYS = [5, 10, 20]
+
+
+def get_error_status_code(error):
+    for attribute in ("code", "status_code"):
+        status_code = getattr(error, attribute, None)
+
+        if isinstance(status_code, int):
+            return status_code
+
+    response = getattr(error, "response", None)
+
+    if response is not None:
+        status_code = getattr(response, "status_code", None)
+
+        if isinstance(status_code, int):
+            return status_code
+
+    return None
+
+
+def generate_with_retries(client, prompt):
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            return client.models.generate_content(
+                model=get_gemini_model(),
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=ArticleEnrichment,
+                    temperature=0.2,
+                ),
+            )
+
+        except Exception as error:
+            status_code = get_error_status_code(error)
+
+            is_retryable = (
+                status_code in RETRYABLE_STATUS_CODES
+            )
+
+            if not is_retryable:
+                raise
+
+            if attempt == len(RETRY_DELAYS):
+                raise
+
+            delay = RETRY_DELAYS[attempt]
+
+            print(
+                f"Temporary Gemini error ({status_code}). "
+                f"Retrying in {delay} seconds..."
+            )
+
+            time.sleep(delay)
 
 
 def enrich_article(article) -> ArticleEnrichment:
@@ -228,7 +295,7 @@ TOPIC SELECTION RULES:
     describe the article's subject adequately.
 12. Never use Open Source AI merely because the article discusses
     software, models, or a Hugging Face project.
-    
+
 TOPIC VS ENTITY DISTINCTION:
 - Topics represent concepts, technical domains, methods, or subject areas.
 - Entities represent named organizations, companies, people, products,
@@ -245,15 +312,17 @@ ARTICLE:
 
     client = get_gemini_client()
 
-    response = client.models.generate_content(
-        model=get_gemini_model(),
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=ArticleEnrichment,
-            temperature=0.2,
-        ),
-    )
+    # response = client.models.generate_content(
+    #     model=get_gemini_model(),
+    #     contents=prompt,
+    #     config=types.GenerateContentConfig(
+    #         response_mime_type="application/json",
+    #         response_schema=ArticleEnrichment,
+    #         temperature=0.2,
+    #     ),
+    # )
+    
+    response = generate_with_retries(client, prompt)
 
     if response.parsed is None:
         raise ValueError(

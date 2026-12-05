@@ -219,7 +219,15 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+run_enrichment_for_ids.py
+
 test_rss_extraction.py
 test_retrieval.py
 test_gemini_connection.py
 test_enrichment.py
+test_story_classifier.py
+
+story_classifier_eval_results.json
+story_eval_labeling_packet.json
+story_classifier_eval_sample.json
+

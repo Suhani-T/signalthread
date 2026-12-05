@@ -23,13 +23,6 @@ class Article(SQLModel, table=True):
         default_factory=lambda: datetime.now(timezone.utc)
     )
 
-    # summary: str | None = None
-    # topics: list[str] = Field(
-    #     default_factory=list,
-    #     sa_type=JSON
-    # )
-    # importance_score: float = 0.5
-
     summary: str | None = None
 
     topics: list[str] = Field(
@@ -43,6 +36,8 @@ class Article(SQLModel, table=True):
     )
 
     importance_score: float = 0.5
+
+    enrichment_prompt_version: str | None = None
 
 
 class Story(SQLModel, table=True):
